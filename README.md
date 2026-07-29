@@ -184,18 +184,11 @@
   </picture>
 </div>
 
-<br/>
-
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Aditya948351&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Aditya948351&show_icons=true&theme=default&hide_border=true&include_all_commits=true&count_private=true"/>
-    <img src="https://github-readme-stats.vercel.app/api?username=Aditya948351&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Aditya948351&layout=compact&theme=radical&hide_border=true&langs_count=10&hide=html,css,tex,procfile,plpgsql,shell,jupyter%20notebook&custom_title=Languages%20Used"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Aditya948351&layout=compact&theme=default&hide_border=true&langs_count=10&hide=html,css,tex,procfile,plpgsql,shell,jupyter%20notebook&custom_title=Languages%20Used"/>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aditya948351&layout=compact&theme=radical&hide_border=true&langs_count=10&hide=html,css,tex,procfile,plpgsql,shell,jupyter%20notebook&custom_title=Languages%20Used" alt="Top Languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=aditya948351&layout=compact&theme=radical&hide_border=true&langs_count=10&hide=html,css,tex,procfile,plpgsql,shell,jupyter%20notebook&custom_title=Languages%20Used&title_color=00bfbf&text_color=c9d1d9&bg_color=0d1117"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=aditya948351&layout=compact&theme=default&hide_border=true&langs_count=10&hide=html,css,tex,procfile,plpgsql,shell,jupyter%20notebook&custom_title=Languages%20Used&title_color=000000&text_color=000000&bg_color=ffffff"/>
+    <img src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=aditya948351&layout=compact&theme=radical&hide_border=true&langs_count=10&hide=html,css,tex,procfile,plpgsql,shell,jupyter%20notebook&custom_title=Languages%20Used" alt="Top Languages" />
   </picture>
 </div>
 
