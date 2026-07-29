@@ -205,54 +205,19 @@
 ---
 
 <div align="center">
-  <h2>🚀 Featured New Projects 🚀</h2>
+  <h2>🤝 Contributed To 🤝</h2>
 </div>
 
 <table align="center" width="100%">
   <tr>
-    <td width="50%" valign="top">
-      <h3>📈 <a href="https://github.com/Aditya948351/commitpulse">CommitPulse</a></h3>
-      <p>High-performance Next.js API that transforms raw GitHub contribution data into premium, 3D isometric monoliths.</p>
-      <a href="https://github.com/Aditya948351/commitpulse"><img src="https://img.shields.io/badge/status-OpenSource-white?style=for-the-badge&logo=github" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🏥 <a href="https://github.com/Aditya948351/sahidawa-india">SahiDawa India</a></h3>
-      <p>Open-source platform to verify medicines, find trusted pharmacies, and report suspicious drugs.</p>
-      <a href="https://github.com/Aditya948351/sahidawa-india"><img src="https://img.shields.io/badge/status-OpenSource-white?style=for-the-badge&logo=github" /></a>
-    </td>
+    <td align="center" width="33%">📈 <a href="https://github.com/Aditya948351/commitpulse">CommitPulse</a></td>
+    <td align="center" width="33%">🏥 <a href="https://github.com/Aditya948351/sahidawa-india">SahiDawa India</a></td>
+    <td align="center" width="33%">🧠 <a href="https://github.com/Aditya948351/PYSCHECARE-main">PsycheCare</a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🧠 <a href="https://github.com/Aditya948351/PYSCHECARE-main">PsycheCare</a></h3>
-      <p>AI-powered mental health platform with emotional support via intelligent chatbot and SOS functionality.</p>
-      <a href="https://github.com/Aditya948351/PYSCHECARE-main"><img src="https://img.shields.io/badge/status-OpenSource-white?style=for-the-badge&logo=github" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🤖 <a href="https://github.com/Aditya948351/telos-runtime">Telos Runtime</a></h3>
-      <p>A closed-loop security runtime preventing "The Great Exfiltration" and Indirect Prompt Injection in Autonomous AI Agents.</p>
-      <a href="https://github.com/Aditya948351/telos-runtime"><img src="https://img.shields.io/badge/status-OpenSource-white?style=for-the-badge&logo=github" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📄 <a href="https://github.com/Aditya948351/pdf-qa-bot">PDF QA Bot</a></h3>
-      <p>A PDF Question-Answering App built with RAG (Retrieval-Augmented Generation) powered by LangChain and Ollama.</p>
-      <a href="https://github.com/Aditya948351/pdf-qa-bot"><img src="https://img.shields.io/badge/status-OpenSource-white?style=for-the-badge&logo=github" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎵 <a href="https://github.com/Aditya948351/Paraline">Paraline</a></h3>
-      <p>Audio-reactive edge visualizer for desktop. Make Windows feel ambient!</p>
-      <a href="https://github.com/Aditya948351/Paraline"><img src="https://img.shields.io/badge/status-OpenSource-white?style=for-the-badge&logo=github" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>✨ <a href="https://github.com/Aditya948351/EaseMotion-css">EaseMotion CSS</a></h3>
-      <p>Animation-first CSS framework with reusable UI components, modern effects, and zero dependencies.</p>
-      <a href="https://github.com/Aditya948351/EaseMotion-css"><img src="https://img.shields.io/badge/status-OpenSource-white?style=for-the-badge&logo=github" /></a>
-    </td>
-    <td width="50%" valign="top">
-    </td>
+    <td align="center" width="33%">🤖 <a href="https://github.com/Aditya948351/telos-runtime">Telos Runtime</a></td>
+    <td align="center" width="33%">📄 <a href="https://github.com/Aditya948351/pdf-qa-bot">PDF QA Bot</a></td>
+    <td align="center" width="33%">🎵 <a href="https://github.com/Aditya948351/Paraline">Paraline</a></td>
   </tr>
 </table>
 
