@@ -63,44 +63,48 @@
 <h2 align="center">📬 Connect With Me</h2>
 
 <p align="center">
-  <a href="https://chat.whatsapp.com/CvNRDJAUoR71oo2v77TmJj">
-    <img src="https://avatars.githubusercontent.com/u/5508982?s=200&v=4" height="48"/>
-  </a>
   <a href="https://www.linkedin.com/in/aditya-patil-a7743a292/">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="48"/>
-  </a>
-  <a href="https://www.gitlab.com/aaa">
-    <img src="https://skillicons.dev/icons?i=gitlab" height="48"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://x.com/AdityaPati84490">
-    <img src="https://skillicons.dev/icons?i=twitter" height="48"/>
-  </a>
-  <a href="https://medium.com/@ap8548328">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium.svg" height="48"/>
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
   </a>
   <a href="https://www.youtube.com/channel/UCGimy_9gWm3yc4KvOVOs7GQ">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" height="48"/>
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
-  <a href="https://codepen.io/Aditya948351">
-    <img src="https://skillicons.dev/icons?i=codepen" height="48"/>
+  <a href="https://medium.com/@ap8548328">
+    <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
   </a>
   <a href="https://discord.com/users/hhrhtfff">
-    <img src="https://skillicons.dev/icons?i=discord" height="48"/>
+    <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
-  <a href="https://www.facebook.com/hhjk">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" height="48"/>
+  <a href="https://chat.whatsapp.com/CvNRDJAUoR71oo2v77TmJj">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
-  <a href="https://www.stackoverflow.com/users/30919839/aditya-patil">
-    <img src="https://skillicons.dev/icons?i=stackoverflow" height="48"/>
+  <a href="https://www.instagram.com/adityapatil8793/">
+    <img src="https://img.shields.io/badge/Instagram_Personal-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Personal" />
   </a>
-  <a href="https://instagram.com/aditya516227">
-    <img src="https://skillicons.dev/icons?i=instagram" height="48"/>
+  <a href="https://www.instagram.com/codeverse_48/">
+    <img src="https://img.shields.io/badge/CodeVerse_48-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Coding" />
+  </a>
+</p>
+
+<h3 align="center">👨‍💻 Coding Profiles</h3>
+<p align="center">
+  <a href="https://www.leetcode.com/adityapatil8793">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
   <a href="https://www.hackerrank.com/ap8548328">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" height="48"/>
+    <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" />
   </a>
-  <a href="https://www.leetcode.com/adityapatil8793">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" height="48"/>
+  <a href="https://codepen.io/Aditya948351">
+    <img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white" alt="CodePen" />
+  </a>
+  <a href="https://www.gitlab.com/aaa">
+    <img src="https://img.shields.io/badge/GitLab-330F63?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" />
+  </a>
+  <a href="https://www.stackoverflow.com/users/30919839/aditya-patil">
+    <img src="https://img.shields.io/badge/StackOverflow-FE7A16?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="StackOverflow" />
   </a>
 </p>
 
@@ -116,7 +120,7 @@
     <td align="center" valign="top">
       <br>
       <a href="https://developer.android.com/courses/" target="_blank">
-        <img src="https://skillicons.dev/icons?i=kotlin,html,css,bootstrap,vite&perline=5" />
+        <img src="https://skillicons.dev/icons?i=kotlin,html,css,bootstrap,vite,typescript,nextjs,nodejs,tailwind&perline=5" />
       </a>
       <br><br>
     </td>
@@ -183,8 +187,16 @@
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aditya948351&show_icons=true&theme=radical&hide_border=true">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditya948351&layout=compact&theme=radical&hide_border=true&langs_count=20&hide=html,css,tex,procfile,plpgsql,shell" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Aditya948351&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Aditya948351&show_icons=true&theme=default&hide_border=true&include_all_commits=true&count_private=true"/>
+    <img src="https://github-readme-stats.vercel.app/api?username=Aditya948351&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Aditya948351&layout=compact&theme=radical&hide_border=true&langs_count=10&hide=html,css,tex,procfile,plpgsql,shell,jupyter%20notebook&custom_title=Languages%20Used"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Aditya948351&layout=compact&theme=default&hide_border=true&langs_count=10&hide=html,css,tex,procfile,plpgsql,shell,jupyter%20notebook&custom_title=Languages%20Used"/>
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aditya948351&layout=compact&theme=radical&hide_border=true&langs_count=10&hide=html,css,tex,procfile,plpgsql,shell,jupyter%20notebook&custom_title=Languages%20Used" alt="Top Languages" />
+  </picture>
 </div>
 
 <div align="center">
@@ -198,6 +210,60 @@
 </div>
 
 ---
+
+<div align="center">
+  <h2>🚀 Featured New Projects 🚀</h2>
+</div>
+
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📈 <a href="https://github.com/Aditya948351/commitpulse">CommitPulse</a></h3>
+      <p>High-performance Next.js API that transforms raw GitHub contribution data into premium, 3D isometric monoliths.</p>
+      <a href="https://github.com/Aditya948351/commitpulse"><img src="https://img.shields.io/badge/status-OpenSource-white?style=for-the-badge&logo=github" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏥 <a href="https://github.com/Aditya948351/sahidawa-india">SahiDawa India</a></h3>
+      <p>Open-source platform to verify medicines, find trusted pharmacies, and report suspicious drugs.</p>
+      <a href="https://github.com/Aditya948351/sahidawa-india"><img src="https://img.shields.io/badge/status-OpenSource-white?style=for-the-badge&logo=github" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 <a href="https://github.com/Aditya948351/PYSCHECARE-main">PsycheCare</a></h3>
+      <p>AI-powered mental health platform with emotional support via intelligent chatbot and SOS functionality.</p>
+      <a href="https://github.com/Aditya948351/PYSCHECARE-main"><img src="https://img.shields.io/badge/status-OpenSource-white?style=for-the-badge&logo=github" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 <a href="https://github.com/Aditya948351/telos-runtime">Telos Runtime</a></h3>
+      <p>A closed-loop security runtime preventing "The Great Exfiltration" and Indirect Prompt Injection in Autonomous AI Agents.</p>
+      <a href="https://github.com/Aditya948351/telos-runtime"><img src="https://img.shields.io/badge/status-OpenSource-white?style=for-the-badge&logo=github" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📄 <a href="https://github.com/Aditya948351/pdf-qa-bot">PDF QA Bot</a></h3>
+      <p>A PDF Question-Answering App built with RAG (Retrieval-Augmented Generation) powered by LangChain and Ollama.</p>
+      <a href="https://github.com/Aditya948351/pdf-qa-bot"><img src="https://img.shields.io/badge/status-OpenSource-white?style=for-the-badge&logo=github" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎵 <a href="https://github.com/Aditya948351/Paraline">Paraline</a></h3>
+      <p>Audio-reactive edge visualizer for desktop. Make Windows feel ambient!</p>
+      <a href="https://github.com/Aditya948351/Paraline"><img src="https://img.shields.io/badge/status-OpenSource-white?style=for-the-badge&logo=github" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>✨ <a href="https://github.com/Aditya948351/EaseMotion-css">EaseMotion CSS</a></h3>
+      <p>Animation-first CSS framework with reusable UI components, modern effects, and zero dependencies.</p>
+      <a href="https://github.com/Aditya948351/EaseMotion-css"><img src="https://img.shields.io/badge/status-OpenSource-white?style=for-the-badge&logo=github" /></a>
+    </td>
+    <td width="50%" valign="top">
+    </td>
+  </tr>
+</table>
+
+<br/>
 
 <div align="center">
   <h2>🌟 Upcoming & Active Projects 🌟</h2>
