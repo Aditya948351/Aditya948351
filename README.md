@@ -100,12 +100,7 @@
   <a href="https://codepen.io/Aditya948351">
     <img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white" alt="CodePen" />
   </a>
-  <a href="https://www.gitlab.com/aaa">
-    <img src="https://img.shields.io/badge/GitLab-330F63?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" />
-  </a>
-  <a href="https://www.stackoverflow.com/users/30919839/aditya-patil">
-    <img src="https://img.shields.io/badge/StackOverflow-FE7A16?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="StackOverflow" />
-  </a>
+
 </p>
 
 ---
