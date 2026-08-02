@@ -214,6 +214,11 @@
     <td align="center" width="33%">📄 <a href="https://github.com/Aditya948351/pdf-qa-bot">PDF QA Bot</a></td>
     <td align="center" width="33%">🎵 <a href="https://github.com/Aditya948351/Paraline">Paraline</a></td>
   </tr>
+  <tr>
+    <td align="center" width="33%">🧩 <a href="https://github.com/Aditya948351/algo">algo</a></td>
+    <td align="center" width="33%">✨ <a href="https://github.com/Aditya948351/EaseMotionCSS">EaseMotionCSS</a></td>
+    <td align="center" width="33%">🌐 <a href="https://github.com/Aditya948351/DevPath-Web">DevPath-Web</a></td>
+  </tr>
 </table>
 
 <br/>
