@@ -3,7 +3,7 @@
 # Welcome Visitor👋, I'm Aditya Patil
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=00A1F7&repeat=false&width=1800&lines=Android+%26+Backend+Developer+%7C+Open+Source+Contributor+%7C+AI%2FML+Explorer+%7C+Python+Backend+Expert+%7C"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=1000&pause=1000&color=00A1F7&repeat=false&width=1800&lines=Android+%26+Backend+Developer+%7C+Open+Source+Contributor+%7C+AI%2FML+Explorer+%7C+Python+Backend+Expert+%7C"/>
   <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=00A1F7&repeat=false&width=1800&lines=Android+%26+Backend+Developer+%7C+Open+Source+Contributor+%7C+AI%2FML+Explorer+%7C+Python+Backend+Expert+%7C"/>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=00A1F7&repeat=false&width=1800&lines=Android+%26+Backend+Developer+%7C+Open+Source+Contributor+%7C+AI%2FML+Explorer+%7C+Python+Backend+Expert+%7C" alt="Typing SVG"/>
 </picture>
@@ -216,7 +216,7 @@
   </tr>
   <tr>
     <td align="center" width="33%">🧩 <a href="https://github.com/Aditya948351/algo">algo</a></td>
-    <td align="center" width="33%">✨ <a href="https://github.com/Aditya948351/EaseMotionCSS">EaseMotionCSS</a></td>
+    <td align="center" width="33%">✨ <a href="https://github.com/Aditya948351/EaseMotion-css">EaseMotion-css</a></td>
     <td align="center" width="33%">🌐 <a href="https://github.com/Aditya948351/DevPath-Web">DevPath-Web</a></td>
   </tr>
 </table>
@@ -323,3 +323,4 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=aditya948351&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" />
 </p>
+ 
