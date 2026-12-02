@@ -91,15 +91,15 @@
 
 <h3 align="center">👨‍💻 Coding Profiles</h3>
 <p align="center">
-  <a href="https://www.leetcode.com/adityapatil8793">
+  <!-- <a href="https://www.leetcode.com/adityapatil8793">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-  </a>
+  </a> -->
   <a href="https://www.hackerrank.com/ap8548328">
     <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" />
   </a>
-  <a href="https://codepen.io/Aditya948351">
+  <!-- <a href="https://codepen.io/Aditya948351">
     <img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white" alt="CodePen" />
-  </a>
+  </a> -->
 
 </p>
 
