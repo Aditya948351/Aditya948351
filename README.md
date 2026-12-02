@@ -66,21 +66,21 @@
   <a href="https://www.linkedin.com/in/aditya-patil-a7743a292/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://x.com/AdityaPati84490">
+  <!-- <a href="https://x.com/AdityaPati84490">
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-  </a>
+  </a> -->
   <a href="https://www.youtube.com/channel/UCGimy_9gWm3yc4KvOVOs7GQ">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
-  <a href="https://medium.com/@ap8548328">
+  <!-- <a href="https://medium.com/@ap8548328">
     <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
-  </a>
-  <a href="https://discord.com/users/hhrhtfff">
+  </a> -->
+  <!-- <a href="https://discord.com/users/hhrhtfff">
     <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-  </a>
-  <a href="https://chat.whatsapp.com/CvNRDJAUoR71oo2v77TmJj">
+  </a> -->
+  <!-- <a href="https://chat.whatsapp.com/CvNRDJAUoR71oo2v77TmJj">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-  </a>
+  </a> -->
   <a href="https://www.instagram.com/adityapatil8793/">
     <img src="https://img.shields.io/badge/Instagram_Personal-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Personal" />
   </a>
