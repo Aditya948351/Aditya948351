@@ -79,7 +79,7 @@
     <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a> -->
   <a href="https://chat.whatsapp.com/CvNRDJAUoR71oo2v77TmJj">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Community" />
   </a>
   <a href="https://www.instagram.com/adityapatil8793/">
     <img src="https://img.shields.io/badge/Instagram_Personal-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Personal" />
