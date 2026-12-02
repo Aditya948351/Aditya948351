@@ -78,9 +78,9 @@
   <!-- <a href="https://discord.com/users/hhrhtfff">
     <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a> -->
-  <!-- <a href="https://chat.whatsapp.com/CvNRDJAUoR71oo2v77TmJj">
+  <a href="https://chat.whatsapp.com/CvNRDJAUoR71oo2v77TmJj">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-  </a> -->
+  </a>
   <a href="https://www.instagram.com/adityapatil8793/">
     <img src="https://img.shields.io/badge/Instagram_Personal-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Personal" />
   </a>
@@ -91,9 +91,9 @@
 
 <h3 align="center">👨‍💻 Coding Profiles</h3>
 <p align="center">
-  <!-- <a href="https://www.leetcode.com/adityapatil8793">
+  <a href="https://www.leetcode.com/adityapatil8793">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-  </a> -->
+  </a>
   <a href="https://huggingface.co/starkbyte45896">
     <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
   </a>
